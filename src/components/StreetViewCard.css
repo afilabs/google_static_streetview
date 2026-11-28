@@ -1,0 +1,33 @@
+.StreetViewCard-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #202124;
+}
+
+.StreetViewCard-frame {
+  position: relative;
+  width: min(400px, calc(100vw - 96px));
+  aspect-ratio: 400 / 200;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #e8eaed;
+}
+
+.StreetViewCard-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.StreetViewCard-message {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 16px;
+  text-align: center;
+  font-size: 14px;
+  color: #5f6368;
+}

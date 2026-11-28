@@ -1,0 +1,40 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: Roboto, system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #202124;
+  background: #e5e3df;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.setup-notice {
+  max-width: 560px;
+  margin: 80px auto;
+  padding: 0 24px;
+}
+
+.setup-notice code {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 14px;
+}
